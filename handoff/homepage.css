@@ -1,0 +1,40 @@
+/* Homepage header: white shield over the full-bleed photo, soft top shade */
+body.home .logoBox .logo svg path{fill:#fefefe}
+body.home banner .slider .item::before{content:"";position:absolute;left:0;top:0;width:100%;height:560px;pointer-events:none;
+background:linear-gradient(to bottom,rgba(8,8,10,.97) 0%,rgba(8,8,10,.9) 28%,rgba(8,8,10,.68) 54%,rgba(8,8,10,.28) 80%,rgba(8,8,10,0) 100%)}
+@media (max-width:1199px){body.home .logoBox .logo svg{width:64px;height:auto}body.home banner .slider .item::before{height:300px}}
+@media (max-width:767px){body.home .logoBox .logo svg{width:48px}}
+/* Phone hero: tall crop of the front view, car fills the width, text below it */
+@media (max-width:767px){
+body.home banner .slider .item img.desktop{display:none}
+body.home banner .slider .item img.mobile{display:block;width:100%;height:auto;aspect-ratio:757/1274;max-height:min(740px,86vh);object-fit:cover;object-position:50% 40%}
+body.home banner .slider .item::before{height:100%;background:linear-gradient(to bottom,rgba(8,8,10,.95) 0,rgba(8,8,10,.84) 13%,rgba(8,8,10,.56) 25%,rgba(8,8,10,.22) 39%,rgba(8,8,10,0) 52%),linear-gradient(to top,rgba(8,8,10,.94) 0,rgba(8,8,10,.86) 110px,rgba(8,8,10,.5) 175px,rgba(8,8,10,0) 240px)}
+body.home banner .slider .item .text_box{display:block;left:20px;right:20px;top:auto;bottom:24px;transform:none}
+body.home banner .slider .item .text_box .wrapBox .box .text h2{font-size:38px;line-height:1;padding-bottom:6px}
+body.home banner .slider .item .text_box .wrapBox .box .text p{font-size:17px;line-height:1.2;padding-bottom:0;border-bottom:0}
+body.home banner .slider .item .text_box .wrapBox .box .btnBox{margin-top:14px}
+body.home banner .slider .item .text_box .wrapBox .box .btnBox a{padding:15px 26px}
+}
+/* No dark strips under the full-width photos */
+body.home .homeWrapper img.banner-image{display:block}
+body.home .homeWrapper img.banner-image[src=""]{display:none}
+/* Full-screen menu on phones and tablets */
+@media (max-width:1199px){
+html.kc-menu-open,html.kc-menu-open body{overflow:hidden}
+body.home header .logoBox{position:relative;z-index:10000001}
+body.home header .leftSide .menuicBox{z-index:10000001}
+body.home header .leftSide .menuicBox::before{content:"";position:absolute;inset:-12px -8px}
+body.home header .leftSide .navigation .menuBox{display:block!important;position:fixed;top:0;left:0;right:0;bottom:0;width:auto;height:auto;padding:132px 20px 40px;background:#08080a;text-align:left;overflow-y:auto;overscroll-behavior:contain;visibility:hidden;opacity:0;transition:opacity .3s ease,visibility 0s linear .3s}
+html.kc-menu-open body.home header .leftSide .navigation .menuBox{visibility:visible;opacity:1;transition:opacity .3s ease}
+body.home header .leftSide .navigation .menuBox #menu-header-menu>li{border-bottom:1px solid rgba(255,255,255,.14);text-align:left}
+body.home header .leftSide .navigation .menuBox #menu-header-menu>li>a{display:flex;justify-content:space-between;align-items:center;padding:17px 0;font-size:24px;line-height:1.2;text-align:left;color:#fff}
+body.home header .leftSide .navigation .menuBox #menu-header-menu>li.menu-item-has-children>a::after{content:"";flex:none;width:9px;height:9px;margin:-4px 5px 0 0;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .3s ease}
+body.home header .leftSide .navigation .menuBox #menu-header-menu>li.menu-item-has-children>a.active::after{transform:translateY(5px) rotate(225deg)}
+body.home header .leftSide .navigation .menuBox #menu-header-menu>li>ul.sub-menu{min-width:0;padding:0 0 14px!important;text-align:left!important}
+body.home header .leftSide .navigation .menuBox #menu-header-menu>li>ul.sub-menu li{text-align:left}
+body.home header .leftSide .navigation .menuBox #menu-header-menu>li>ul.sub-menu li a{display:block;padding:12px 0!important;font-size:16px;line-height:20px;letter-spacing:1px;text-align:left!important;color:rgba(255,255,255,.78)}
+body.home header .leftSide .navigation .menuBox #menu-header-menu a:hover{color:#fff}
+body.home header .leftSide .navigation .menuBox #menu-header-menu>li>ul.sub-menu li a::after{display:none}
+}
+@media (min-width:992px) and (max-width:1199px){body.home header .leftSide .navigation .menuBox{padding:150px 85px 60px}}
+@media (prefers-reduced-motion:reduce){body.home header .leftSide .navigation .menuBox,body.home header .leftSide .menuicBox span{transition:none!important}}
