@@ -1,5 +1,7 @@
 # Koenigsegg Chicago: logo update
 
+**Download all files:** https://sigovs.github.io/Koenigsegg-Chicago/
+
 **Live preview:** https://sigovs.github.io/Koenigsegg-Chicago/preview/
 
 ![Homepage header preview](homepage-header-preview.png)
