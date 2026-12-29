@@ -6,7 +6,19 @@ body.home .logoBox .logo svg path{fill:#fefefe}
 body.home banner .slider .item::before{content:"";position:absolute;left:0;top:0;width:100%;height:400px;pointer-events:none;
 background:linear-gradient(to bottom,rgba(8,8,10,.97) 0%,rgba(8,8,10,.9) 28%,rgba(8,8,10,.68) 54%,rgba(8,8,10,.28) 80%,rgba(8,8,10,0) 100%)}
 @media (max-width:1199px){body.home .logoBox .logo svg{width:64px;height:auto}body.home banner .slider .item::before{height:250px}}
-@media (max-width:767px){body.home .logoBox .logo svg{width:48px}body.home banner .slider .item::before{height:125px;opacity:.9}}
+@media (max-width:767px){body.home .logoBox .logo svg{width:48px}}
+/* Phone hero: tall crop of the front view, car fills the width, text below it */
+@media (max-width:767px){
+body.home banner .slider .item img.desktop{display:none}
+body.home banner .slider .item img.mobile{display:block;width:100%;height:138vw;max-height:640px;object-fit:cover;object-position:50% 50%}
+body.home banner .slider .item::before{height:100%;background:linear-gradient(to bottom,rgba(8,8,10,.94) 0,rgba(8,8,10,.78) 70px,rgba(8,8,10,.3) 135px,rgba(8,8,10,0) 190px),linear-gradient(to top,rgb(8,8,10) 0,rgb(8,8,10) 66px,rgba(8,8,10,.8) 135px,rgba(8,8,10,0) 230px)}
+body.home banner .slider .item{padding-bottom:64px;background:#08080a}
+body.home banner .slider .item .text_box{display:block;left:20px;right:20px;top:auto;bottom:24px;transform:none}
+body.home banner .slider .item .text_box .wrapBox .box .text h2{font-size:38px;line-height:1;padding-bottom:6px}
+body.home banner .slider .item .text_box .wrapBox .box .text p{font-size:17px;line-height:1.2;padding-bottom:0;border-bottom:0}
+body.home banner .slider .item .text_box .wrapBox .box .btnBox{margin-top:14px}
+body.home banner .slider .item .text_box .wrapBox .box .btnBox a{padding:15px 26px}
+}
 /* No dark strips under the full-width photos */
 body.home .homeWrapper img.banner-image{display:block}
 body.home .homeWrapper img.banner-image[src=""]{display:none}
